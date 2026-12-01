@@ -540,7 +540,7 @@
     <text class="ch md-h" style="animation-delay:1000ms" x="465" y="165" xml:space="preserve"> </text>
     <text class="ch md-h" style="animation-delay:1020ms" x="474" y="165" xml:space="preserve">·</text>
     <text class="ch md-h" style="animation-delay:1040ms" x="483" y="165" xml:space="preserve"> </text>
-    <text class="ch md-h" style="animation-delay:1060ms" x="492" y="165" xml:space="preserve">5</text>
+    <text class="ch md-h" style="animation-delay:1060ms" x="492" y="165" xml:space="preserve">6</text>
     <text class="ch md-h" style="animation-delay:1080ms" x="501" y="165" xml:space="preserve"> </text>
     <text class="ch md-h" style="animation-delay:1100ms" x="510" y="165" xml:space="preserve">r</text>
     <text class="ch md-h" style="animation-delay:1120ms" x="519" y="165" xml:space="preserve">e</text>
@@ -844,7 +844,7 @@
     <rect class="heat-cell heat-0" x="730" y="339" width="8" height="8" rx="1" style="animation-delay:4794ms"/>
     <rect class="heat-cell heat-0" x="730" y="349" width="8" height="8" rx="1" style="animation-delay:4794ms"/>
     <rect class="heat-cell heat-0" x="740" y="289" width="8" height="8" rx="1" style="animation-delay:4808ms"/>
-    <rect class="heat-cell heat-0" x="740" y="299" width="8" height="8" rx="1" style="animation-delay:4808ms"/>
+    <rect class="heat-cell heat-1" x="740" y="299" width="8" height="8" rx="1" style="animation-delay:4808ms"/>
     <rect class="heat-cell heat-0" x="740" y="309" width="8" height="8" rx="1" style="animation-delay:4808ms"/>
     <rect class="heat-cell heat-0" x="740" y="319" width="8" height="8" rx="1" style="animation-delay:4808ms"/>
     <rect class="heat-cell heat-0" x="740" y="329" width="8" height="8" rx="1" style="animation-delay:4808ms"/>
