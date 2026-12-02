@@ -1,7 +1,7 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-01T06:40:42.753Z",
-  "repoCount": 6,
+  "fetchedAt": "2026-12-02T13:46:29.790Z",
+  "repoCount": 7,
   "repos": [
     {
       "name": "Campus-LostNFound",
@@ -32,29 +32,39 @@
       "name": "Scholarium",
       "fork": false,
       "bytes": 80125
+    },
+    {
+      "name": "TerraLuna",
+      "fork": false,
+      "bytes": 808282
     }
   ],
-  "totalBytes": 537863,
+  "totalBytes": 1346145,
   "languages": [
     {
+      "name": "TypeScript",
+      "bytes": 761942,
+      "percent": 56.6
+    },
+    {
       "name": "Python",
-      "bytes": 249302,
-      "percent": 46.35
+      "bytes": 262800,
+      "percent": 19.52
     },
     {
       "name": "JavaScript",
       "bytes": 213975,
-      "percent": 39.78
+      "percent": 15.9
     },
     {
       "name": "CSS",
-      "bytes": 56458,
-      "percent": 10.5
+      "bytes": 88899,
+      "percent": 6.6
     },
     {
       "name": "HTML",
-      "bytes": 18128,
-      "percent": 3.37
+      "bytes": 18529,
+      "percent": 1.38
     }
   ]
 }
