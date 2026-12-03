@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-02T13:46:29.790Z",
+  "fetchedAt": "2026-12-03T18:00:16.040Z",
   "repoCount": 7,
   "repos": [
     {
@@ -31,40 +31,40 @@
     {
       "name": "Scholarium",
       "fork": false,
-      "bytes": 80125
+      "bytes": 85880
     },
     {
       "name": "TerraLuna",
       "fork": false,
-      "bytes": 808282
+      "bytes": 808351
     }
   ],
-  "totalBytes": 1346145,
+  "totalBytes": 1351969,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 761942,
-      "percent": 56.6
+      "bytes": 759418,
+      "percent": 56.17
     },
     {
       "name": "Python",
-      "bytes": 262800,
-      "percent": 19.52
+      "bytes": 263094,
+      "percent": 19.46
     },
     {
       "name": "JavaScript",
-      "bytes": 213975,
-      "percent": 15.9
+      "bytes": 213463,
+      "percent": 15.79
     },
     {
       "name": "CSS",
-      "bytes": 88899,
-      "percent": 6.6
+      "bytes": 95988,
+      "percent": 7.1
     },
     {
       "name": "HTML",
-      "bytes": 18529,
-      "percent": 1.38
+      "bytes": 20006,
+      "percent": 1.48
     }
   ]
 }
