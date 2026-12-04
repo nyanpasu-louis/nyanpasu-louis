@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-03T18:00:16.040Z",
+  "fetchedAt": "2026-12-04T23:07:18.295Z",
   "repoCount": 7,
   "repos": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "Cosmic-Overanalysis",
       "fork": false,
-      "bytes": 49589
+      "bytes": 48046
     },
     {
       "name": "nyanpasu-louis",
@@ -26,45 +26,45 @@
     {
       "name": "Puk-Gaai-Dik-Haai-Ji",
       "fork": false,
-      "bytes": 0
+      "bytes": 172389
     },
     {
       "name": "Scholarium",
       "fork": false,
-      "bytes": 85880
+      "bytes": 81341
     },
     {
       "name": "TerraLuna",
       "fork": false,
-      "bytes": 808351
+      "bytes": 807979
     }
   ],
-  "totalBytes": 1351969,
+  "totalBytes": 1517904,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 759418,
-      "percent": 56.17
+      "bytes": 760647,
+      "percent": 50.11
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 354350,
+      "percent": 23.34
     },
     {
       "name": "Python",
       "bytes": 263094,
-      "percent": 19.46
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 213463,
-      "percent": 15.79
+      "percent": 17.33
     },
     {
       "name": "CSS",
-      "bytes": 95988,
-      "percent": 7.1
+      "bytes": 112663,
+      "percent": 7.42
     },
     {
       "name": "HTML",
-      "bytes": 20006,
-      "percent": 1.48
+      "bytes": 27150,
+      "percent": 1.79
     }
   ]
 }
