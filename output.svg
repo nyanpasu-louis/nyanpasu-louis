@@ -852,7 +852,7 @@
     <rect class="heat-cell heat-3" x="740" y="319" width="8" height="8" rx="1" style="animation-delay:4848ms"/>
     <rect class="heat-cell heat-2" x="740" y="329" width="8" height="8" rx="1" style="animation-delay:4848ms"/>
     <rect class="heat-cell heat-3" x="740" y="339" width="8" height="8" rx="1" style="animation-delay:4848ms"/>
-    <rect class="heat-cell heat-0" x="740" y="349" width="8" height="8" rx="1" style="animation-delay:4848ms"/>
+    <rect class="heat-cell heat-4" x="740" y="349" width="8" height="8" rx="1" style="animation-delay:4848ms"/>
   </g>
   <!-- line 04 · prompt · first char at 6348ms, last at 6908ms -->
   <g>
