@@ -1,47 +1,7 @@
 {
  "user": "nyanpasu-louis",
- "generatedAt": "2026-12-05T22:39:57.375Z",
+ "generatedAt": "2026-12-06T22:44:28.668Z",
  "weeks": [
-  {
-   "start": "2026-04-19",
-   "days": [
-    {
-     "date": "2026-04-19",
-     "level": 0,
-     "count": 0
-    },
-    {
-     "date": "2026-04-20",
-     "level": 0,
-     "count": 0
-    },
-    {
-     "date": "2026-04-21",
-     "level": 0,
-     "count": 0
-    },
-    {
-     "date": "2026-04-22",
-     "level": 0,
-     "count": 0
-    },
-    {
-     "date": "2026-04-23",
-     "level": 0,
-     "count": 0
-    },
-    {
-     "date": "2026-04-24",
-     "level": 0,
-     "count": 0
-    },
-    {
-     "date": "2026-04-25",
-     "level": 0,
-     "count": 0
-    }
-   ]
-  },
   {
    "start": "2026-04-26",
    "days": [
@@ -1319,6 +1279,46 @@
      "date": "2026-12-05",
      "level": 4,
      "count": 11
+    }
+   ]
+  },
+  {
+   "start": "2026-12-06",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "level": 0,
+     "count": 0
+    },
+    {
+     "date": null,
+     "level": 0,
+     "count": 0
+    },
+    {
+     "date": null,
+     "level": 0,
+     "count": 0
+    },
+    {
+     "date": null,
+     "level": 0,
+     "count": 0
+    },
+    {
+     "date": null,
+     "level": 0,
+     "count": 0
+    },
+    {
+     "date": null,
+     "level": 0,
+     "count": 0
+    },
+    {
+     "date": null,
+     "level": 0,
+     "count": 0
     }
    ]
   }
