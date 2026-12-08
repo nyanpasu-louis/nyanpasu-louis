@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-06T22:44:30.248Z",
+  "fetchedAt": "2026-12-08T04:55:47.810Z",
   "repoCount": 7,
   "repos": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "Cosmic-Overanalysis",
       "fork": false,
-      "bytes": 48046
+      "bytes": 25831
     },
     {
       "name": "nyanpasu-louis",
@@ -39,32 +39,32 @@
       "bytes": 807979
     }
   ],
-  "totalBytes": 1517904,
+  "totalBytes": 1495689,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 760647,
-      "percent": 50.11
+      "percent": 50.86
     },
     {
       "name": "JavaScript",
-      "bytes": 354350,
-      "percent": 23.34
+      "bytes": 344534,
+      "percent": 23.04
     },
     {
       "name": "Python",
       "bytes": 263094,
-      "percent": 17.33
+      "percent": 17.59
     },
     {
       "name": "CSS",
-      "bytes": 112663,
-      "percent": 7.42
+      "bytes": 102295,
+      "percent": 6.84
     },
     {
       "name": "HTML",
-      "bytes": 27150,
-      "percent": 1.79
+      "bytes": 25119,
+      "percent": 1.68
     }
   ]
 }
