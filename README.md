@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <img src="./output.svg" width="780" alt="README.md - a markdown file that types itself.">
 </p>
 
