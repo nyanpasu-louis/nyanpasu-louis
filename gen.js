@@ -466,7 +466,12 @@ function buildLanguageChart(stats, barWidth = BAR.WIDTH) {
     top.push({ label: '', cls: 'lang-other', percent: (restBytes / total) * 100 });
   }
 
-  for (const item of top) item.percentInt = Math.round(item.percent);
+  const usedClasses = new Set(top.map((item) => item.cls));
+  const spareClasses = Object.values(LANGUAGE_CLASS).filter((cls) => !usedClasses.has(cls));
+  for (const item of top) {
+    if (item.label && item.cls === 'lang-other') item.cls = spareClasses.shift();
+    item.percentInt = Math.round(item.percent);
+  }
 
   // 百分比补足到 100
   let percentSum = top.reduce((sum, item) => sum + item.percentInt, 0);
@@ -1618,11 +1623,11 @@ function emitSvg(plan) {
   out.push('    .langbar-cell { opacity: 0; animation: appear 1ms step-start both }');
   out.push('');
   out.push('    .lang-js    { fill: var(--code) }');
-  out.push('    .lang-ts    { fill: var(--code) }');
-  out.push('    .lang-py    { fill: var(--heading) }');
+  out.push('    .lang-ts    { fill: var(--heading) }');
+  out.push('    .lang-py    { fill: var(--prose) }');
   out.push('    .lang-css   { fill: var(--cmd) }');
   out.push('    .lang-html  { fill: var(--quote) }');
-  out.push('    .lang-sh    { fill: var(--bullet) }');
+  out.push('    .lang-sh    { fill: #398b67 }');
   out.push('    .lang-other { fill: var(--mark) }');
   out.push('');
   out.push('    .tty-bg     { fill: var(--bg) }');

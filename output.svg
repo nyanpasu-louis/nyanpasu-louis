@@ -98,11 +98,11 @@
     .langbar-cell { opacity: 0; animation: appear 1ms step-start both }
 
     .lang-js    { fill: var(--code) }
-    .lang-ts    { fill: var(--code) }
-    .lang-py    { fill: var(--heading) }
+    .lang-ts    { fill: var(--heading) }
+    .lang-py    { fill: var(--prose) }
     .lang-css   { fill: var(--cmd) }
     .lang-html  { fill: var(--quote) }
-    .lang-sh    { fill: var(--bullet) }
+    .lang-sh    { fill: #398b67 }
     .lang-other { fill: var(--mark) }
 
     .tty-bg     { fill: var(--bg) }
