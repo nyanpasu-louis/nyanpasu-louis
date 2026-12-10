@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-09T01:46:47.625Z",
+  "fetchedAt": "2026-12-10T06:12:20.360Z",
   "repoCount": 7,
   "repos": [
     {
@@ -36,35 +36,35 @@
     {
       "name": "TerraLuna",
       "fork": false,
-      "bytes": 807979
+      "bytes": 713035
     }
   ],
-  "totalBytes": 1495689,
+  "totalBytes": 1400745,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 760647,
-      "percent": 50.86
+      "bytes": 691692,
+      "percent": 49.38
     },
     {
       "name": "JavaScript",
-      "bytes": 344534,
-      "percent": 23.04
+      "bytes": 349968,
+      "percent": 24.98
     },
     {
       "name": "Python",
-      "bytes": 263094,
-      "percent": 17.59
+      "bytes": 249596,
+      "percent": 17.82
     },
     {
       "name": "CSS",
-      "bytes": 102295,
-      "percent": 6.84
+      "bytes": 84458,
+      "percent": 6.03
     },
     {
       "name": "HTML",
-      "bytes": 25119,
-      "percent": 1.68
+      "bytes": 25031,
+      "percent": 1.79
     }
   ]
 }
