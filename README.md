@@ -6,5 +6,4 @@
 
   | TerraLuna     | Cosmic-Overanalysis | Conica| Scholarium|
   | ----------- | ----------- | ----------- |----------- |
-  | ![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/TerraLuna)     | ![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/Cosmic-Overanalysis)      | ![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/Conica)|
-![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/Scholarium)|
+  | ![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/TerraLuna)     | ![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/Cosmic-Overanalysis)      | ![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/Conica)|![Stone Badge](https://stone.professorlee.work/api/stone/nyanpasu-louis/Scholarium)|
