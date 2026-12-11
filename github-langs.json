@@ -1,12 +1,17 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-10T14:14:01.454Z",
-  "repoCount": 7,
+  "fetchedAt": "2026-12-11T07:59:41.402Z",
+  "repoCount": 8,
   "repos": [
     {
       "name": "Campus-LostNFound",
       "fork": false,
       "bytes": 193697
+    },
+    {
+      "name": "Conica",
+      "fork": false,
+      "bytes": 22942
     },
     {
       "name": "Cosmic-Overanalysis",
@@ -16,7 +21,7 @@
     {
       "name": "nyanpasu-louis",
       "fork": false,
-      "bytes": 99930
+      "bytes": 100305
     },
     {
       "name": "nyanpasu-louis.github.io",
@@ -39,32 +44,32 @@
       "bytes": 713035
     }
   ],
-  "totalBytes": 1402894,
+  "totalBytes": 1426211,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 691692,
-      "percent": 49.3
+      "percent": 48.5
     },
     {
       "name": "JavaScript",
-      "bytes": 350994,
-      "percent": 25.02
+      "bytes": 368954,
+      "percent": 25.87
     },
     {
       "name": "Python",
       "bytes": 249596,
-      "percent": 17.79
+      "percent": 17.5
     },
     {
       "name": "CSS",
-      "bytes": 85372,
-      "percent": 6.09
+      "bytes": 89184,
+      "percent": 6.25
     },
     {
       "name": "HTML",
-      "bytes": 25240,
-      "percent": 1.8
+      "bytes": 26785,
+      "percent": 1.88
     }
   ]
 }
