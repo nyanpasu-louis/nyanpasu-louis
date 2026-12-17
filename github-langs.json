@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-16T22:59:16.612Z",
+  "fetchedAt": "2026-12-17T20:27:29.172Z",
   "repoCount": 9,
   "repos": [
     {
@@ -31,7 +31,7 @@
     {
       "name": "nyanpasu-louis.github.io",
       "fork": false,
-      "bytes": 114762
+      "bytes": 50292
     },
     {
       "name": "Puk-Gaai-Dik-Haai-Ji",
@@ -49,37 +49,37 @@
       "bytes": 713035
     }
   ],
-  "totalBytes": 1688421,
+  "totalBytes": 1623951,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 691692,
-      "percent": 40.97
+      "percent": 42.59
     },
     {
       "name": "Python",
       "bytes": 490824,
-      "percent": 29.07
+      "percent": 30.22
     },
     {
       "name": "JavaScript",
-      "bytes": 379452,
-      "percent": 22.47
+      "bytes": 338488,
+      "percent": 20.84
     },
     {
       "name": "CSS",
-      "bytes": 89184,
-      "percent": 5.28
+      "bytes": 71989,
+      "percent": 4.43
     },
     {
       "name": "HTML",
-      "bytes": 33477,
-      "percent": 1.98
+      "bytes": 27166,
+      "percent": 1.67
     },
     {
       "name": "Batchfile",
       "bytes": 3792,
-      "percent": 0.22
+      "percent": 0.23
     }
   ]
 }
