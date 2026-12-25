@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-24T21:13:50.161Z",
+  "fetchedAt": "2026-12-25T21:14:35.107Z",
   "repoCount": 10,
   "repos": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "Campus-LostNFound",
       "fork": false,
-      "bytes": 646439
+      "bytes": 584259
     },
     {
       "name": "Conica",
@@ -54,42 +54,42 @@
       "bytes": 33050
     }
   ],
-  "totalBytes": 1864723,
+  "totalBytes": 1802543,
   "languages": [
-    {
-      "name": "Python",
-      "bytes": 698469,
-      "percent": 37.46
-    },
     {
       "name": "TypeScript",
       "bytes": 691692,
-      "percent": 37.09
+      "percent": 38.37
+    },
+    {
+      "name": "Python",
+      "bytes": 634969,
+      "percent": 35.23
     },
     {
       "name": "JavaScript",
       "bytes": 338488,
-      "percent": 18.15
+      "percent": 18.78
     },
     {
       "name": "CSS",
       "bytes": 71989,
-      "percent": 3.86
+      "percent": 3.99
     },
     {
       "name": "C#",
       "bytes": 33050,
-      "percent": 1.77
+      "percent": 1.83
     },
     {
       "name": "HTML",
       "bytes": 27166,
-      "percent": 1.46
+      "percent": 1.51
     },
     {
       "name": "Batchfile",
-      "bytes": 3869,
-      "percent": 0.21
+      "bytes": 5189,
+      "percent": 0.29
     }
   ]
 }
