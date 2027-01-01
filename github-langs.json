@@ -1,6 +1,6 @@
 {
   "user": "nyanpasu-louis",
-  "fetchedAt": "2026-12-31T21:47:58.155Z",
+  "fetchedAt": "2027-01-01T22:05:12.573Z",
   "repoCount": 10,
   "repos": [
     {
@@ -41,7 +41,7 @@
     {
       "name": "Scholarium",
       "fork": false,
-      "bytes": 81341
+      "bytes": 63724
     },
     {
       "name": "TerraLuna",
@@ -54,37 +54,37 @@
       "bytes": 33050
     }
   ],
-  "totalBytes": 1802987,
+  "totalBytes": 1785370,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 691692,
-      "percent": 38.36
+      "percent": 38.74
     },
     {
       "name": "Python",
-      "bytes": 635013,
-      "percent": 35.22
+      "bytes": 632740,
+      "percent": 35.44
     },
     {
       "name": "JavaScript",
-      "bytes": 338488,
-      "percent": 18.77
+      "bytes": 329784,
+      "percent": 18.47
     },
     {
       "name": "CSS",
-      "bytes": 72315,
-      "percent": 4.01
+      "bytes": 60866,
+      "percent": 3.41
     },
     {
       "name": "C#",
-      "bytes": 33050,
-      "percent": 1.83
+      "bytes": 43148,
+      "percent": 2.42
     },
     {
       "name": "HTML",
-      "bytes": 27240,
-      "percent": 1.51
+      "bytes": 21951,
+      "percent": 1.23
     },
     {
       "name": "Batchfile",
